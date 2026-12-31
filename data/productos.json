@@ -48,7 +48,11 @@
       "category": "sofas"
     },
     {
+      "coverImage": "/data/uploads/sofa-cama.jpeg",
       "price": 400,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2026-12-31-at-17.16.08.jpeg"
+      ],
       "variants": [],
       "requiresConfig": true,
       "visible": true,
