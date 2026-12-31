@@ -2,5 +2,11 @@
   "brandName": "Icoinc House",
   "whatsappNumber": "+34667547254",
   "phoneDisplay": "+34667547254",
-  "email": "outleticonic54@gmail.com"
+  "email": "outleticonic54@gmail.com",
+  "conversionLabels": {
+    "whatsappCart": "+34667547254",
+    "whatsappProduct": "+34667547254",
+    "call": "+34667547254",
+    "quoteForm": "+34667547254"
+  }
 }
