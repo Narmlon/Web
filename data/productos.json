@@ -98,6 +98,44 @@
       ],
       "description": "sofa que se ase camita",
       "category": "sofas"
+    },
+    {
+      "price": 250,
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "3 ",
+      "categoryLabel": "Armarios ",
+      "title": "Armario 3p",
+      "id": "Armario ",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco "
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian "
+            },
+            {
+              "extra": 0,
+              "name": "Wengue "
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo"
+            }
+          ],
+          "label": "Color "
+        }
+      ],
+      "description": "armario de 3 puertas almacenaje ",
+      "category": "Armarios "
     }
   ]
 }
