@@ -21,22 +21,22 @@ collections:
               - { label: "Visible en la web", name: "visible", widget: "boolean", default: true, required: false }
               - { label: "ID (sin espacios)", name: "id", widget: "string" }
               - { label: "Referencia", name: "ref", widget: "string" }
-              - label: "Categoría"
-                name: "category"
-                widget: "select"
-                options:
-                  - { label: "Canapés", value: "canapes" }
-                  - { label: "Colchones", value: "colchones" }
-                  - { label: "Sofás", value: "sofas" }
-                  - { label: "Cabeceros", value: "cabeceros" }
-              - { label: "Etiqueta de categoría", name: "categoryLabel", widget: "string", default: "Canapés" }
+              - { label: "Categoría (slug, ej. sofas, canapes, escritorios)", name: "category", widget: "string", default: "canapes", hint: "Puedes escribir cualquier categoría nueva en minúsculas y sin tildes." }
+              - { label: "Etiqueta de categoría (visible)", name: "categoryLabel", widget: "string", default: "Canapés", hint: "Nombre que verá el cliente en los filtros (ej. Sofás, Escritorios)." }
               - { label: "Título", name: "title", widget: "string" }
               - { label: "Descripción", name: "description", widget: "text", required: false }
               - { label: "Precio base (0 = Consultar)", name: "price", widget: "number", value_type: "float", default: 0 }
               - { label: "Exigir configuración antes de añadir", name: "requiresConfig", widget: "boolean", default: false, required: false }
-              - label: "Imágenes"
+              - { label: "Foto de portada", name: "coverImage", widget: "image", required: false, hint: "Imagen principal de la tarjeta y primera foto de la ficha." }
+              - label: "Galería interior del producto"
+                name: "galleryImages"
+                widget: "list"
+                required: false
+                field: { label: "Foto adicional", name: "image", widget: "image" }
+              - label: "Imágenes (compatibilidad anterior)"
                 name: "images"
                 widget: "list"
+                required: false
                 field: { label: "Imagen", name: "image", widget: "image" }
               - label: "Variantes (medidas / acabados base)"
                 name: "variants"
@@ -57,7 +57,6 @@ collections:
                     fields:
                       - { label: "Nombre del valor", name: "name", widget: "string" }
                       - { label: "Recargo (€)", name: "extra", widget: "number", value_type: "float", default: 0, required: false }
-
   - name: "configuracion"
     label: "Apariencia y marca"
     files:
