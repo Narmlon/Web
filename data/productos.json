@@ -1,0 +1,73 @@
+
+```json
+{
+  "items": [
+    {
+      "visible": true,
+      "id": "sofa-chaiselongue-roma",
+      "ref": "IH-SOF-010",
+      "category": "sofas",
+      "categoryLabel": "Sofás",
+      "title": "Sofá Chaiselongue Roma",
+      "description": "Asientos deslizantes y arcón abatible con tapizado antimanchas.",
+      "price": 890,
+      "requiresConfig": true,
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+      ],
+      "variants": [
+        { "name": "260 cm", "price": 890 },
+        { "name": "290 cm", "price": 990 }
+      ],
+      "configOptions": [
+        {
+          "label": "Lado de chaiselongue",
+          "choices": [
+            { "name": "Derecha (mirando de frente)", "extra": 0 },
+            { "name": "Izquierda (mirando de frente)", "extra": 0 }
+          ]
+        },
+        {
+          "label": "Color / Tapizado",
+          "choices": [
+            { "name": "Gris perla", "extra": 0 },
+            { "name": "Arena", "extra": 0 },
+            { "name": "Terracota", "extra": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "visible": true,
+      "id": "canape-nordico-roble",
+      "ref": "IH-CAN-001",
+      "category": "canapes",
+      "categoryLabel": "Canapés",
+      "title": "Canapé Abatible Nórdico Roble",
+      "description": "Arcón de gran capacidad con tapa transpirable 3D.",
+      "price": 389,
+      "requiresConfig": true,
+      "images": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+      ],
+      "variants": [
+        { "name": "135x190 cm", "price": 389 },
+        { "name": "150x190 cm", "price": 429 }
+      ],
+      "configOptions": [
+        {
+          "label": "Apertura",
+          "choices": [
+            { "name": "Frontal (estándar)", "extra": 0 },
+            { "name": "Lateral derecha", "extra": 35 },
+            { "name": "Lateral izquierda", "extra": 35 }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+---
+
