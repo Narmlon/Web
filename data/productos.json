@@ -46,6 +46,53 @@
       ],
       "description": "Sofá Oscar con chaiselongue\n* Medidas totales: 265 cm x 155 cm\n* Fondo parte corta: 90 cm\n* Diseño moderno y elegante\n* Chaiselongue amplio y cómodo\n* Asientos confortables y espaciosos\n* Asientos deslizantes para mayor profundidad y confort\n* Respaldos reclinables multiposición para descanso personalizado\n* Cojines y respaldos acolchados de alta densidad\n* Estructura resistente y duradera\n* Tapizado suave y de fácil mantenimiento\n* Ideal para salón o zona de descanso\n* Perfecto para disfrutar en familia o recibir invitados",
       "category": "sofas"
+    },
+    {
+      "price": 400,
+      "variants": [],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "2",
+      "categoryLabel": "Sofás",
+      "title": "Sofa Cama Chaiselongue",
+      "images": [
+        "/data/uploads/sofa-cama.jpeg"
+      ],
+      "id": "SofaCama",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Gris claro"
+            },
+            {
+              "extra": 0,
+              "name": "Gris Oscuro"
+            },
+            {
+              "extra": 0,
+              "name": "Beige"
+            }
+          ],
+          "label": "Color"
+        },
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Izquierda"
+            },
+            {
+              "extra": 0,
+              "name": "Derecha"
+            }
+          ],
+          "label": "Lado chaislongue"
+        }
+      ],
+      "description": "sofa que se ase camita",
+      "category": "sofas"
     }
   ]
 }
