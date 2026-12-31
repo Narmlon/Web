@@ -1,19 +1,12 @@
-
-```json
 {
   "brandName": "Iconic House",
   "brandMark": "IH",
-  "logoUrl": "",
-  "faviconUrl": "",
-  "colors": {
-    "bg": "#f8f7f4",
-    "surface": "#ffffff",
-    "text": "#18181b",
-    "primary": "#18181b",
-    "accent": "#b08968",
-    "whatsapp": "#16a34a"
-  }
+  "logoUrl": "/data/uploads/logo.jpeg",
+  "faviconUrl": "/data/uploads/logo.jpeg",
+  "bg": "#F7F6F2",
+  "surface": "#FFFFFF",
+  "text": "#1A1A1A",
+  "primary": "#111111",
+  "accent": "#B8860B",
+  "whatsapp": "#25D366"
 }
-```
-
----
