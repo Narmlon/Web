@@ -1,0 +1,96 @@
+
+```yaml
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "data/uploads"
+public_folder: "/data/uploads"
+locale: "es"
+
+collections:
+  - name: "productos"
+    label: "Productos"
+    files:
+      - label: "Catálogo de productos"
+        name: "catalogo"
+        file: "data/productos.json"
+        fields:
+          - label: "Productos"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Visible en la web", name: "visible", widget: "boolean", default: true, required: false }
+              - { label: "ID (sin espacios)", name: "id", widget: "string" }
+              - { label: "Referencia", name: "ref", widget: "string" }
+              - { label: "Categoría"
+                name: "category"
+                widget: "select"
+                options:
+                  - { label: "Canapés", value: "canapes" }
+                  - { label: "Colchones", value: "colchones" }
+                  - { label: "Sofás", value: "sofas" }
+                  - { label: "Cabeceros", value: "cabeceros" }
+              - { label: "Etiqueta de categoría", name: "categoryLabel", widget: "string", default: "Canapés" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descripción", name: "description", widget: "text", required: false }
+              - { label: "Precio base (0 = Consultar)", name: "price", widget: "number", value_type: "float", default: 0 }
+              - { label: "Exigir configuración antes de añadir", name: "requiresConfig", widget: "boolean", default: false, required: false }
+              - label: "Imágenes"
+                name: "images"
+                widget: "list"
+                field: { label: "Imagen", name: "image", widget: "image" }
+              - label: "Variantes (medidas / acabados base)"
+                name: "variants"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Nombre de variante", name: "name", widget: "string" }
+                  - { label: "Precio", name: "price", widget: "number", value_type: "float" }
+              - label: "Opciones configurables (color, lado, apertura, etc.)"
+                name: "configOptions"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Etiqueta del campo", name: "label", widget: "string" }
+                  - label: "Valores disponibles"
+                    name: "choices"
+                    widget: "list"
+                    fields:
+                      - { label: "Nombre del valor", name: "name", widget: "string" }
+                      - { label: "Recargo (€)", name: "extra", widget: "number", value_type: "float", default: 0, required: false }
+
+  - name: "configuracion"
+    label: "Apariencia y marca"
+    files:
+      - label: "Colores, logo y favicon"
+        name: "apariencia"
+        file: "data/apariencia.json"
+        fields:
+          - { label: "Nombre comercial", name: "brandName", widget: "string", default: "Iconic House" }
+          - { label: "Iniciales de respaldo", name: "brandMark", widget: "string", default: "IH" }
+          - { label: "Logo (cabecera)", name: "logoUrl", widget: "image", required: false }
+          - { label: "Favicon (pestaña)", name: "faviconUrl", widget: "image", required: false }
+          - { label: "Color fondo", name: "bg", widget: "string", default: "#f8f7f4" }
+          - { label: "Color tarjetas", name: "surface", widget: "string", default: "#ffffff" }
+          - { label: "Color texto", name: "text", widget: "string", default: "#18181b" }
+          - { label: "Color principal", name: "primary", widget: "string", default: "#18181b" }
+          - { label: "Color acento", name: "accent", widget: "string", default: "#b08968" }
+          - { label: "Color WhatsApp", name: "whatsapp", widget: "string", default: "#16a34a" }
+      - label: "Contacto y Google Ads"
+        name: "ajustes"
+        file: "data/ajustes.json"
+        fields:
+          - { label: "Nombre comercial", name: "brandName", widget: "string", default: "Iconic House" }
+          - { label: "WhatsApp (sin + ni espacios)", name: "whatsappNumber", widget: "string", default: "34600111222" }
+          - { label: "Teléfono visible", name: "phoneDisplay", widget: "string", default: "+34 600 111 222" }
+          - { label: "Correo de contacto", name: "email", widget: "string", default: "info@iconichouse.com" }
+          - { label: "ID Google Ads (opcional)", name: "googleAdsId", widget: "string", required: false, default: "" }
+          - label: "Etiquetas de conversión (opcional)", name: "conversionLabels", widget: "object", required: false, fields:
+              - { label: "Pedido WhatsApp carrito", name: "whatsappCart", widget: "string", required: false }
+              - { label: "Consulta WhatsApp producto", name: "whatsappProduct", widget: "string", required: false }
+              - { label: "Llamada telefónica", name: "call", widget: "string", required: false }
+              - { label: "Formulario presupuesto", name: "quoteForm", widget: "string", required: false }
+```
+
+---
