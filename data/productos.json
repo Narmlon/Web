@@ -635,7 +635,7 @@
       ],
       "requiresConfig": true,
       "visible": true,
-      "ref": "11",
+      "ref": "12",
       "categoryLabel": "Somier",
       "title": "Somier Morpheo Lamina Reforzada",
       "images": [
@@ -684,7 +684,7 @@
       ],
       "requiresConfig": true,
       "visible": true,
-      "ref": "12",
+      "ref": "13",
       "categoryLabel": "Base Tapizada",
       "title": "Base Tapizada",
       "images": [
@@ -706,7 +706,7 @@
       ],
       "requiresConfig": true,
       "visible": true,
-      "ref": "13",
+      "ref": "14",
       "categoryLabel": "Complementos",
       "title": "Mesita Eco 3 cajones ",
       "images": [
@@ -754,7 +754,7 @@
       ],
       "requiresConfig": true,
       "visible": true,
-      "ref": "14",
+      "ref": "15",
       "categoryLabel": "Complementos",
       "title": "Comoda Eco 4 Cajones ",
       "images": [
@@ -835,7 +835,7 @@
       ],
       "requiresConfig": true,
       "visible": true,
-      "ref": "15",
+      "ref": "16",
       "categoryLabel": "Complementos",
       "title": "Cabecero de polipiel ",
       "images": [
@@ -888,7 +888,7 @@
       ],
       "requiresConfig": true,
       "visible": true,
-      "ref": "16",
+      "ref": "17",
       "categoryLabel": "Complementos ",
       "title": "Mesa de centro elevable ",
       "images": [
@@ -912,6 +912,396 @@
       ],
       "description": "MESA DE CENTRO ELEVABLE – DISEÑO Y FUNCIONALIDAD\n\nMesa de centro elevable con un diseño moderno y práctico, ideal para tu salón. Su sistema de elevación permite adaptar la altura de la mesa para mayor comodidad, perfecta para comer, trabajar o disfrutar de tus momentos de descanso.\n\n* Sistema de apertura elevable.\n* Diseño moderno y elegante.\n* Superficie amplia y funcional.\n* Ideal para salones y salas de estar.\n* Fácil de combinar con diferentes estilos de mobiliario.\n* Práctica y versátil para el uso diario.\n\nMedidas:\n\n* Ancho: 90 cm.\n* Fondo: 50 cm.\n\nComodidad, diseño y funcionalidad para aprovechar al máximo tu salón.",
       "category": "Complementos"
+    },
+    {
+      "price": 120,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 125
+        },
+        {
+          "name": "105x190",
+          "price": 140
+        },
+        {
+          "name": "120x190",
+          "price": 145
+        },
+        {
+          "name": "135x190",
+          "price": 145
+        },
+        {
+          "name": "150x190",
+          "price": 155
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "18",
+      "categoryLabel": "Colchones",
+      "title": "Colchón modelo white economico",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.35.58-2-.jpeg"
+      ],
+      "id": "Colchónwhite",
+      "configOptions": [],
+      "description": "COLCHÓN MODELO WHITE – CONFORT, TRANSPIRABILIDAD Y DESCANSO\n\nColchón diseñado para ofrecer un descanso cómodo y saludable, combinando espuma HR de alta densidad con una capa de viscoelástica que se adapta al contorno del cuerpo. Su estructura favorece la ventilación y proporciona un soporte ergonómico para el descanso diario.\n\n* Altura: 22 cm.\n* 2 cm de viscoelástica de alta calidad.\n* Núcleo de espuma HR de alta densidad.\n* Firmeza media-alta para un soporte equilibrado.\n* Tejido Stretch termorregulador.\n* Tejido 3D para favorecer la ventilación.\n* Materiales hipoalergénicos y tratamiento antiácaros.\n* Alta transpirabilidad para un descanso más fresco.\n* Diseño ergonómico que ayuda a aliviar los puntos de presión.\nCalidad, confort y transpirabilidad para disfrutar cada noche de un descanso reparador.",
+      "category": "Colchones"
+    },
+    {
+      "price": 140,
+      "variants": [
+        {
+          "name": "80x180",
+          "price": 140
+        },
+        {
+          "name": "80x190",
+          "price": 140
+        },
+        {
+          "name": "90x180",
+          "price": 140
+        },
+        {
+          "name": "90x190",
+          "price": 140
+        },
+        {
+          "name": "90x200",
+          "price": 150
+        },
+        {
+          "name": "105x190",
+          "price": 150
+        },
+        {
+          "name": "105x200",
+          "price": 155
+        },
+        {
+          "name": "120x190",
+          "price": 160
+        },
+        {
+          "name": "135x190",
+          "price": 160
+        },
+        {
+          "name": "135x200",
+          "price": 170
+        },
+        {
+          "name": "140x190",
+          "price": 170
+        },
+        {
+          "name": "140x200",
+          "price": 180
+        },
+        {
+          "name": "150x190",
+          "price": 170
+        },
+        {
+          "name": "150x200",
+          "price": 180
+        },
+        {
+          "name": "160x190",
+          "price": 190
+        },
+        {
+          "name": "160x200",
+          "price": 190
+        },
+        {
+          "name": "180x190",
+          "price": 210
+        },
+        {
+          "name": "180x200",
+          "price": 210
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "19",
+      "categoryLabel": "Colchones ",
+      "title": "Colchón Viscoelástico Grafeno 25cm",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.35.59-1-.jpeg"
+      ],
+      "id": "Colchongrafeno",
+      "configOptions": [],
+      "description": "Colchón Viscoelastico Grafeno (25 cm)\nEl Colchón Grafeno está pensado para ofrecer un descanso firme, adaptable y bien ventilado, con 25 cm de altura y un acabado claro con diseño Grafeno. Combina un núcleo de alta densidad con una acogida viscoelástica y un sistema de ventilación integral para mantener una sensación fresca y estable noche tras noche.\nCaracterísticas principales\n* Núcleo Eliocell de alta densidad: base firme y estable que aporta un soporte ergonómico y favorece la independencia de lechos\n* Capa superior viscoelástica: proporciona una acogida progresiva y confortable para aliviar puntos de presión\n* Tejido Stretch de alto gramaje: tacto suave y agradable al contacto\n* Marco reforzado: mayor estabilidad perimetral y resistencia estructural\n* Tejido inferior 3D y platabanda doble 3D: favorecen la ventilación continua del colchón y la evacuación de la humedad\n* Tratamiento antiácaros: ayuda a mantener un entorno de descanso más higiénico",
+      "category": "Colchones"
+    },
+    {
+      "price": 165,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 165
+        },
+        {
+          "name": "90x200",
+          "price": 170
+        },
+        {
+          "name": "105x190",
+          "price": 180
+        },
+        {
+          "name": "105x200",
+          "price": 190
+        },
+        {
+          "name": "120x190",
+          "price": 195
+        },
+        {
+          "name": "135x190",
+          "price": 195
+        },
+        {
+          "name": "135x200",
+          "price": 200
+        },
+        {
+          "name": "140x190",
+          "price": 200
+        },
+        {
+          "name": "140x200",
+          "price": 210
+        },
+        {
+          "name": "150x190",
+          "price": 200
+        },
+        {
+          "name": "150x200",
+          "price": 210
+        },
+        {
+          "name": "160x190",
+          "price": 240
+        },
+        {
+          "name": "160x200",
+          "price": 240
+        },
+        {
+          "name": "180x190",
+          "price": 270
+        },
+        {
+          "name": "180x200",
+          "price": 270
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "20",
+      "categoryLabel": "Colchones",
+      "title": "Colchón Viscoelástico Grafeno 30cm",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.35.58.jpeg"
+      ],
+      "id": "Colchonviscografeno30cm",
+      "configOptions": [],
+      "description": "Colchón Viscoelastico Grafeno (30 cm)\nEl Colchón Grafeno de 30 cm ofrece un descanso firme, ergonómico y termorregulador, combinando una platabanda oscura con acabado capitoné y un núcleo pensado para mantener la estabilidad noche tras noche. Su capa viscoelástica con grafeno se adapta progresivamente al cuerpo para aliviar puntos de presión y favorecer un sueño profundo.\nCaracterísticas principales\n* Núcleo Eliocell de alta densidad: base firme y estable que brinda un soporte óptimo para la columna y mayor durabilidad\n* Capa viscoelástica con grafeno: acogida progresiva y envolvente para reducir la presión corporal\n* Tejido Stretch de alto gramaje: tacto suave, elástico y fresco\n* Hilo de plata y carbono integrado: orientado a aportar frescura, bienestar y protección en el tejido\n* Tejido inferior 3D y platabanda acolchada con doble transpiración: favorecen la circulación del aire, el control antihumedad y una temperatura equilibrada\n* Tratamiento antiácaros: ayuda a mantener un entorno de descanso higiénico y libre de alérgenos\n* Diseño anatómico, silencioso y ergonómico: pensado para adaptarse al contorno del cuerpo sin ruidos",
+      "category": "Colchones"
+    },
+    {
+      "price": 185,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 185
+        },
+        {
+          "name": "90x200",
+          "price": 205
+        },
+        {
+          "name": "105x190",
+          "price": 205
+        },
+        {
+          "name": "105x200",
+          "price": 220
+        },
+        {
+          "name": "120x190",
+          "price": 230
+        },
+        {
+          "name": "135x190",
+          "price": 230
+        },
+        {
+          "name": "135x200",
+          "price": 255
+        },
+        {
+          "name": "140x190",
+          "price": 240
+        },
+        {
+          "name": "140x200",
+          "price": 265
+        },
+        {
+          "name": "150x190",
+          "price": 240
+        },
+        {
+          "name": "150x200",
+          "price": 265
+        },
+        {
+          "name": "160x200",
+          "price": 275
+        },
+        {
+          "name": "180x200",
+          "price": 330
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "21",
+      "categoryLabel": "Colchones ",
+      "title": "Colchón Titanic (30 cm) – Muelles Ensacados",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.35.58-1-.jpeg"
+      ],
+      "id": "Colchontitanicmuelles ",
+      "configOptions": [],
+      "description": "Colchón Titanic (30 cm) – Muelles Ensacados\nEl Colchón Titanic está diseñado para ofrecer un descanso firme, ergonómico y duradero, combinando una altura de 30 cm con un acabado moderno en tonos grises y acolchado geométrico. Gracias a su sistema de muelles ensacados y su núcleo de alta densidad, proporciona un soporte estable para la columna y una excelente independencia de lechos, ideal para dormir sin interrupciones.\nCaracterísticas principales\n* Muelles ensacados e independencia de lechos: reduce la transmisión de movimientos para un descanso profundo y continuo, perfecto para parejas.\n* Tejido Stretch Grafeno Premium: ofrece una suavidad excepcional al tacto, alta transpirabilidad y propiedades higiénicas para un entorno de descanso más saludable.\n* Acolchado 3D de alto confort: brinda una acogida envolvente y ergonómica que ayuda a aliviar la presión y mejorar la sensación de descanso.\n* Núcleo de alta densidad: base firme y estable que asegura un soporte óptimo para la columna y una mayor durabilidad.\n* Reversible: permite aprovechar el colchón por ambas caras, favoreciendo su mantenimiento y vida útil.\n* Platabanda reforzada con 4 asas: estructura robusta con asas laterales que facilitan la manipulación y el giro del colchón.\n* Hipoalergénico y antibacteriano: tratamiento antiácaros, antibacteriano y antihongos que protege frente a alérgenos y mantiene el colchón fresco e higiénico.\n* Calidad garantizada: fabricado con materiales seleccionados y respaldo de garantía de satisfacción.",
+      "category": "Colchones "
+    },
+    {
+      "price": 210,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 210
+        },
+        {
+          "name": "90x200",
+          "price": 220
+        },
+        {
+          "name": "105x190",
+          "price": 220
+        },
+        {
+          "name": "105x200",
+          "price": 235
+        },
+        {
+          "name": "120x190",
+          "price": 235
+        },
+        {
+          "name": "135x190",
+          "price": 235
+        },
+        {
+          "name": "140x190",
+          "price": 250
+        },
+        {
+          "name": "140x200",
+          "price": 255
+        },
+        {
+          "name": "150x190",
+          "price": 250
+        },
+        {
+          "name": "150x200",
+          "price": 255
+        },
+        {
+          "name": "160x200",
+          "price": 280
+        },
+        {
+          "name": "180x200",
+          "price": 340
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "22",
+      "categoryLabel": "Colchones ",
+      "title": "Colchón Royal (30 cm) – Muelles ensacados ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.35.59.jpeg"
+      ],
+      "id": "Colchonroyal",
+      "configOptions": [],
+      "description": "Colchón Royal (30 cm) – Alta Gama\nEl Colchón Royal está diseñado para ofrecer un descanso profundo, fresco y ergonómico noche tras noche. Con 30 cm de altura y una estética elegante con acabado capitoné y platabanda en tejido nobuck, combina soporte punto a punto con materiales de alta durabilidad pensados para mantener su forma y confort durante años.\nCaracterísticas principales\n* Muelles ensacados independientes: soporte punto a punto que se adapta a la anatomía de tu cuerpo y reduce la transferencia de movimiento (ideal para parejas).\n* Tejido superior Stretch con grafeno: tacto suave, elástico y de alto gramaje, con alta transpirabilidad y control térmico para un descanso más fresco.\n* Hilo de plata + hilo de carbono: tecnología avanzada orientada a neutralizar olores, regular la electricidad estática y mejorar la sensación de descanso.\n* Tejido inferior 3D: favorece la ventilación continua del núcleo para evitar la acumulación de humedad y calor.\n* Higiénico y antialérgico: materiales concebidos para dificultar la proliferación de ácaros, bacterias y alérgenos.\n* Platabanda con tejido nobuck y 4 asas reforzadas: acabado sofisticado y resistente que facilita el giro y la manipulación del colchón.\n* Estructura fija (no desenfundable): diseño pensado para aportar mayor estabilidad estructural y un confort uniforme.",
+      "category": "Colchones "
+    },
+    {
+      "price": 260,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 260
+        },
+        {
+          "name": "105x190",
+          "price": 280
+        },
+        {
+          "name": "120x190",
+          "price": 300
+        },
+        {
+          "name": "135x190",
+          "price": 300
+        },
+        {
+          "name": "140x190",
+          "price": 310
+        },
+        {
+          "name": "150x190",
+          "price": 310
+        },
+        {
+          "name": "150x200",
+          "price": 330
+        },
+        {
+          "name": "160x200",
+          "price": 350
+        },
+        {
+          "name": "180x200",
+          "price": 440
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "23",
+      "categoryLabel": "Colchones ",
+      "title": "Colchón Yanis Maxima calidad (35 cm) – Muelles ensacados y viscoelástico ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.35.58-3-.jpeg"
+      ],
+      "id": "Colchonyanis",
+      "configOptions": [],
+      "description": "Colchón Yanis (35 cm) – Alta Gama\nEl Colchón Yanis es un modelo de alta gama de 35 cm de altura (con tecnología Visco Adaptive), pensado para ofrecer una acogida anatómica, firmeza equilibrada y un descanso fresco y reparador. Su acabado en tonos claros con detalle marrón y etiqueta frontal combina estética clásica con materiales orientados a la durabilidad.\nCaracterísticas principales\n* Muelles ensacados de alta densidad: soporte punto a punto que reduce la transferencia de movimientos y favorece la alineación de la columna\n*7cm de viscoelastico\n* Tejido superior Stretch Grafeno: suavidad y frescura que ayudan a regular la temperatura y eliminar la electricidad estática\n* Tejido exterior Stretch de alta calidad: elasticidad y confort superior para adaptarse al cuerpo\n* Excelente gramaje: mayor durabilidad, firmeza y soporte para un uso prolongado\n* Tejido inferior 3D: favorece la ventilación continua para mantener el colchón fresco e higiénico\n* Hilo de plata e hilo de carbono: tecnología orientada a neutralizar olores y mejorar la calidad del descanso\n* Higiénico y antialérgico: ayuda a reducir ácaros y bacterias para proteger el entorno de descanso\n* Platabanda con tejido nobuck y 4 asas: acabado elegante, resistente y fácil de manipular\n* Estructura fija (no desenfundable): optimizada para mayor estabilidad y resistencia (en la barra inferior de iconos también figura como reversible, indeformable, anatómico, viscogel y transpirable)",
+      "category": "Colchones "
     }
   ]
 }
