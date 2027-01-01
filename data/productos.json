@@ -401,6 +401,517 @@
       ],
       "description": "Armario moderno y funcional, diseñado para ofrecer gran capacidad de almacenamiento, comodidad y organización en tu dormitorio.\n\n* 4 puertas de apertura práctica.\n* 2 cajones inferiores para guardar ropa y accesorios.\n* Amplio espacio interior de almacenamiento.\n* Baldas para organizar prendas y complementos.\n* Barra para colgar ropa.\n* Diseño moderno y elegante.\n* Excelente aprovechamiento del espacio.\n\nMedidas: 200 × 200 × 50 cm.\n\nCalidad, amplitud y diseño para mantener tu hogar siempre organizado.",
       "category": "Armarios"
+    },
+    {
+      "price": 170,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.28.09.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.43-1-.jpeg"
+      ],
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 170
+        },
+        {
+          "name": "90x200",
+          "price": 195
+        },
+        {
+          "name": "105x190",
+          "price": 180
+        },
+        {
+          "name": "105x200",
+          "price": 200
+        },
+        {
+          "name": "120x190",
+          "price": 185
+        },
+        {
+          "name": "135x190",
+          "price": 185
+        },
+        {
+          "name": "135x200",
+          "price": 200
+        },
+        {
+          "name": "140x190",
+          "price": 190
+        },
+        {
+          "name": "140x200",
+          "price": 215
+        },
+        {
+          "name": "150x190",
+          "price": 190
+        },
+        {
+          "name": "150x200",
+          "price": 215
+        },
+        {
+          "name": "160x190",
+          "price": 240
+        },
+        {
+          "name": "160x200",
+          "price": 240
+        },
+        {
+          "name": "180x190",
+          "price": 280
+        },
+        {
+          "name": "180x200",
+          "price": 280
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "9",
+      "categoryLabel": "Canapés",
+      "title": "Canapé abatible gran capacidad ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.43.jpeg"
+      ],
+      "id": "Canapéabatible",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco "
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo "
+            },
+            {
+              "extra": 0,
+              "name": "Wengue "
+            }
+          ],
+          "label": "Color"
+        },
+        {
+          "choices": [
+            {
+              "extra": 50,
+              "name": "Tapa partida "
+            },
+            {
+              "extra": 30,
+              "name": "Apertura lateral "
+            }
+          ],
+          "label": "Adicional "
+        }
+      ],
+      "description": "CANAPÉ ABATIBLE – GRAN CAPACIDAD DE ALMACENAMIENTO\n\nCanapé abatible de diseño moderno y elegante, ideal para aprovechar al máximo el espacio de tu dormitorio y mantener todo perfectamente organizado.\n\n* Amplio arcón interior de gran capacidad.\n* Tapa tapizada con tejido 3D transpirable.\n* Sistema de apertura mediante hidráulicos para una apertura cómoda y sencilla.\n* Estructura resistente y reforzada.\n* Esquinas reforzadas para mayor estabilidad.\n* Excelente aprovechamiento del espacio.\n* Diseño práctico, funcional y duradero.\n\nOPCIONES DISPONIBLES:\n\n* Apertura lateral, ideal para habitaciones donde se necesita aprovechar mejor el espacio.\n* Tapa partida, perfecta para espacios pequeños o accesos reducidos donde no cabe una tapa entera.\n⁠\nDisponible en diferentes medidas.\n\nCalidad, resistencia y almacenamiento extra para disfrutar de un dormitorio más ordenado y funcional.",
+      "category": "canapes"
+    },
+    {
+      "price": 190,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.30.26.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.30.27-1-.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "10",
+      "categoryLabel": "Litera ",
+      "title": "Litera Metalica 90x190",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.30.27.jpeg"
+      ],
+      "id": "Literametalica ",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 60,
+              "name": "Litera + 1 Colchon 90x190 "
+            },
+            {
+              "extra": 100,
+              "name": "Litera + 2 Colchones 90x190"
+            }
+          ],
+          "label": "Adicional "
+        }
+      ],
+      "description": "LITERA METÁLICA REFORZADA 90x190– RESISTENCIA Y FUNCIONALIDAD\n\nLitera de estructura metálica reforzada, diseñada para ofrecer estabilidad, seguridad y comodidad. Una solución práctica y moderna para aprovechar al máximo el espacio en dormitorios juveniles, habitaciones compartidas o alojamientos.\n\n* Estructura metálica reforzada y resistente.\n* Diseño estable y duradero.\n* Escalera de acceso integrada.\n* Barandilla superior de seguridad.\n* Diseño funcional que permite ahorrar espacio.\n* Ideal para dormitorios juveniles, habitaciones de invitados y espacios compartidos.\n\nResistencia, comodidad y ahorro de espacio en un solo producto.",
+      "category": "Litera"
+    },
+    {
+      "price": 110,
+      "galleryImages": [],
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 110
+        },
+        {
+          "name": "105x190",
+          "price": 115
+        },
+        {
+          "name": "120x190",
+          "price": 120
+        },
+        {
+          "name": "135x190",
+          "price": 120
+        },
+        {
+          "name": "150x190",
+          "price": 125
+        },
+        {
+          "name": "150x200",
+          "price": 130
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "11",
+      "categoryLabel": "Somier",
+      "title": "Somier Basic Lamina ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.49.34.jpeg"
+      ],
+      "id": "Somierlamina",
+      "configOptions": [],
+      "description": "SOMIER BASIC DE LÁMINAS – COMODIDAD Y RESISTENCIA\n\nSomier de láminas diseñado para ofrecer una base estable, resistente y funcional para tu colchón. Una opción práctica y económica que combina comodidad y durabilidad para el descanso diario.\n\n* Estructura metálica resistente.\n* Láminas de madera para una correcta sujeción del colchón.\n* Buena distribución del peso.\n* Diseño sencillo, práctico y funcional.\n* Patas incluidas para mayor estabilidad.\n* Fácil montaje y mantenimiento.\n* Ideal para todo tipo de dormitorios.\n\nDisponible en diferentes medidas.\n\nUna solución económica y funcional para disfrutar de un descanso cómodo y estable.",
+      "category": "Somier"
+    },
+    {
+      "price": 120,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 120
+        },
+        {
+          "name": "90x200",
+          "price": 125
+        },
+        {
+          "name": "105x190",
+          "price": 125
+        },
+        {
+          "name": "120x190",
+          "price": 130
+        },
+        {
+          "name": "135x190",
+          "price": 130
+        },
+        {
+          "name": "150x190",
+          "price": 135
+        },
+        {
+          "name": "150x200",
+          "price": 140
+        },
+        {
+          "name": "160x200",
+          "price": 150
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "11",
+      "categoryLabel": "Somier",
+      "title": "Somier Morpheo Lamina Reforzada",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.56.09.jpeg"
+      ],
+      "id": "Somierlaminareforzada",
+      "configOptions": [],
+      "description": "SOMIER DE LÁMINAS REFORZADAS – MÁXIMA ESTABILIDAD Y RESISTENCIA\n\nSomier de estructura reforzada, diseñado para proporcionar una base firme, estable y duradera para tu colchón. Ideal para quienes buscan mayor resistencia y un soporte fiable para el descanso diario.\n\n* Estructura metálica reforzada de gran resistencia.\n* Láminas de madera gruesas y resistentes.\n* Excelente soporte y distribución del peso.\n* Patas metálicas redondas incluidas.\n* Mayor estabilidad y firmeza.\n* Diseño práctico y funcional.\n* Ideal para uso diario.\n\nDisponible en diferentes medidas.\n\nResistencia, calidad y estabilidad para disfrutar de un descanso cómodo y duradero",
+      "category": "Somier"
+    },
+    {
+      "price": 135,
+      "variants": [
+        {
+          "name": "90x190",
+          "price": 135
+        },
+        {
+          "name": "90x200",
+          "price": 140
+        },
+        {
+          "name": "105x190",
+          "price": 135
+        },
+        {
+          "name": "120x190",
+          "price": 140
+        },
+        {
+          "name": "135x190",
+          "price": 140
+        },
+        {
+          "name": "150x190",
+          "price": 145
+        },
+        {
+          "name": "150x200",
+          "price": 155
+        },
+        {
+          "name": "160x200",
+          "price": 160
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "12",
+      "categoryLabel": "Base Tapizada",
+      "title": "Base Tapizada",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-21.04.02.jpeg"
+      ],
+      "id": "Basetapizada",
+      "configOptions": [],
+      "description": "BASE TAPIZADA – FIRMEZA, ESTABILIDAD Y CONFORT\n\nBase tapizada diseñada para proporcionar un soporte firme y uniforme al colchón, mejorando la estabilidad y comodidad durante el descanso. Una opción resistente y elegante para completar tu equipo de descanso.\n\n* Estructura interior resistente y reforzada.\n* Superficie tapizada de gran calidad.\n* Tejido transpirable para favorecer la ventilación.\n* Soporte firme y uniforme para el colchón.\n* Patas incluidas para mayor estabilidad.\n* Diseño moderno, sencillo y funcional.\n* Ideal para todo tipo de dormitorios.\n\nDisponible en diferentes medidas.\n\nCalidad, resistencia y confort para disfrutar de un descanso completo.",
+      "category": "Base Tapizada"
+    },
+    {
+      "price": 70,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.45.jpeg213.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.45.jpeg55.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.45.jpeg146.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.46.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.46.jpeg416.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "13",
+      "categoryLabel": "Complementos",
+      "title": "Mesita Eco 3 cajones ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.45.jpeg"
+      ],
+      "id": "Mesita3cajones",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco"
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo "
+            },
+            {
+              "extra": 0,
+              "name": "Wengue"
+            }
+          ],
+          "label": "Color"
+        }
+      ],
+      "description": "MESITA DE NOCHE DE 3 CAJONES – DISEÑO Y ORGANIZACIÓN\n\nMesita de noche moderna y funcional, ideal para complementar tu dormitorio y mantener tus objetos personales siempre organizados y al alcance de la mano.\n\n* 3 cajones amplios para guardar accesorios y objetos personales.\n* Espacio de almacenamiento práctico y funcional.\n* Diseño moderno y elegante.\n* Fácil apertura y acceso a los cajones.\n* Estructura resistente y duradera.\n* Ideal para colocar junto a la cama.\n* Perfecta para combinar con nuestros dormitorios y armarios.\n\nMedidas:\n\n* Alto: 62 cm.\n* Ancho: 45 cm.\n* Fondo: 31 cm.\n\nDisponible en diferentes acabados.\n\nEstilo, comodidad y organización en cada detalle para tu hogar.",
+      "category": "Complementos"
+    },
+    {
+      "price": 140,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.44.jpegojhoi.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.45.jpeghgf.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.44.jpe-molg.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.44.jpegjbui.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.44.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "14",
+      "categoryLabel": "Complementos",
+      "title": "Comoda Eco 4 Cajones ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.12.43.jpeg-ñk.jpeg"
+      ],
+      "id": "Comoda4cajones",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco"
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo"
+            },
+            {
+              "extra": 0,
+              "name": "Wengue "
+            }
+          ],
+          "label": "Color"
+        }
+      ],
+      "description": "CÓMODA DE 4 CAJONES – DISEÑO Y ORGANIZACIÓN\n\nCómoda moderna y funcional, ideal para aportar espacio de almacenamiento extra a tu dormitorio y mantener tu ropa y accesorios siempre organizados.\n\n* 4 cajones amplios para guardar ropa y objetos personales.\n* Gran capacidad de almacenamiento.\n* Diseño moderno y elegante.\n* Cajones de fácil apertura y acceso.\n* Estructura resistente y duradera.\n* Ideal para dormitorios y habitaciones juveniles.\n* Perfecta para combinar con nuestros armarios y mesitas de noche.\n\nMedidas:\n\n* Alto: 78 cm.\n* Ancho: 90 cm.\n* Fondo: 36 cm.\n\nDisponible en diferentes acabados.\n\nEstilo, comodidad y funcionalidad en cada detalle para tu hogar.",
+      "category": "Complementos"
+    },
+    {
+      "coverImage": "",
+      "price": 110,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.37.jpeg33.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.37.jpeg545.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.37.jpegn.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.36.jpeg12.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.37.jpegn.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.37.jpeg21.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.36.jpegbbb.jpeg"
+      ],
+      "variants": [
+        {
+          "name": "90x120",
+          "price": 110
+        },
+        {
+          "name": "105x120",
+          "price": 110
+        },
+        {
+          "name": "120x120",
+          "price": 125
+        },
+        {
+          "name": "135x120",
+          "price": 125
+        },
+        {
+          "name": "150x190",
+          "price": 125
+        },
+        {
+          "name": "160x120",
+          "price": 130
+        },
+        {
+          "name": "180x120",
+          "price": 140
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "15",
+      "categoryLabel": "Complementos",
+      "title": "Cabecero de polipiel ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.20.36.jpeg"
+      ],
+      "id": "Cabecerodepolipiel",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco"
+            },
+            {
+              "extra": 0,
+              "name": "Gris plata"
+            },
+            {
+              "extra": 0,
+              "name": "Gris oscuro "
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Negro "
+            },
+            {
+              "extra": 0,
+              "name": "Wengue "
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo "
+            }
+          ],
+          "label": "Color "
+        }
+      ],
+      "description": "CABECERO DE POLIPIEL – DISEÑO Y ELEGANCIA PARA TU DORMITORIO\n\nCabecero tapizado en polipiel, diseñado para aportar un toque moderno y elegante a tu dormitorio. Combina estilo, comodidad y funcionalidad, convirtiéndose en el complemento perfecto para tu cama.\n\n* Tapizado en polipiel de fácil limpieza.\n* Diseño moderno y elegante.\n* Acabado suave y agradable al tacto.\n* Aporta comodidad como respaldo para la cama.\n* Fácil mantenimiento y limpieza.\n* Ideal para combinar con canapés y bases tapizadas.\n\nDisponible en diferentes medidas y acabados.\n\nRenueva tu dormitorio con un toque de estilo, confort y elegancia.",
+      "category": "Complementos"
+    },
+    {
+      "price": 95,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.24.46.jpeg2.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.24.45.jpeg1.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "16",
+      "categoryLabel": "Complementos ",
+      "title": "Mesa de centro elevable ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-20.24.45.jpeg"
+      ],
+      "id": "Mesaelevable",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            }
+          ],
+          "label": "Color"
+        }
+      ],
+      "description": "MESA DE CENTRO ELEVABLE – DISEÑO Y FUNCIONALIDAD\n\nMesa de centro elevable con un diseño moderno y práctico, ideal para tu salón. Su sistema de elevación permite adaptar la altura de la mesa para mayor comodidad, perfecta para comer, trabajar o disfrutar de tus momentos de descanso.\n\n* Sistema de apertura elevable.\n* Diseño moderno y elegante.\n* Superficie amplia y funcional.\n* Ideal para salones y salas de estar.\n* Fácil de combinar con diferentes estilos de mobiliario.\n* Práctica y versátil para el uso diario.\n\nMedidas:\n\n* Ancho: 90 cm.\n* Fondo: 50 cm.\n\nComodidad, diseño y funcionalidad para aprovechar al máximo tu salón.",
+      "category": "Complementos"
     }
   ]
 }
