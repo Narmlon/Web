@@ -3,10 +3,10 @@
   "brandMark": "IH",
   "logoUrl": "/data/uploads/logo.jpeg",
   "faviconUrl": "/data/uploads/logo.jpeg",
-  "bg": "#F7F6F2",
+  "bg": "#F2F4F0",
   "surface": "#FFFFFF",
-  "text": "#1A1A1A",
-  "primary": "#111111",
-  "accent": "#B8860B",
-  "whatsapp": "#25D366"
+  "text": "#1F2621",
+  "primary": "#2C4034",
+  "accent": "#C07A56",
+  "whatsapp": "#18824B"
 }
