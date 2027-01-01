@@ -254,6 +254,153 @@
       ],
       "description": "Sofá Grecia 3+2\n* Diseño moderno y elegante\n* Asientos amplios y cómodos\n* Respaldos acolchados de gran confort\n* Brazos acolchados\n* Estructura resistente y duradera\n* Ideal para salón o sala de estar\n* Disponible en colores: Gris oscuro, gris claro y beige\n\nMedidas sofá 3 plazas:\n* Ancho: 180 cm\n* Fondo aproximado: 90 cm\n* Asientos de 72 cm cada uno\n\nMedidas sofá 2 plazas:\n* Ancho: 140 cm\n* Fondo aproximado: 90 cm\n* Asientos de 52 cm cada uno",
       "category": "sofas"
+    },
+    {
+      "price": 200,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.04.04-2-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.05.41.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.04.05.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.04.03.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.04.04.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.04.04-1-.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "6",
+      "categoryLabel": "Armarios",
+      "title": "Armario Eco 2 Puertas ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.10.22.jpeg"
+      ],
+      "id": "Armario2puertas",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco"
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo"
+            },
+            {
+              "extra": 0,
+              "name": "Wengue"
+            }
+          ],
+          "label": "Color "
+        }
+      ],
+      "description": "Armario moderno y funcional, diseñado para ofrecer comodidad, organización y aprovechar al máximo el espacio de tu dormitorio.\n\n* 2 puertas de apertura práctica.\n* 2 cajones inferiores para guardar ropa y accesorios.\n* Amplio espacio interior de almacenamiento.\n* Baldas para organizar prendas y complementos.\n* Barra para colgar ropa.\n* Diseño moderno y elegante.\n* Excelente aprovechamiento del espacio.\n\nMedidas: 100 × 200 × 50 cm.\n\nCalidad, capacidad y diseño para mantener tu hogar siempre organizado.",
+      "category": "Armarios"
+    },
+    {
+      "price": 250,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.54.16-1-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.54.16.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.54.17-1-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.54.16-2-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.54.16-3-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.54.17.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "7",
+      "categoryLabel": "Armarios",
+      "title": "Armario Eco 3 Puertas ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.15.43.jpeg"
+      ],
+      "id": "Armario3puertas",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco"
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian "
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo"
+            },
+            {
+              "extra": 0,
+              "name": "Wengue"
+            }
+          ],
+          "label": "Color"
+        }
+      ],
+      "description": "Armario moderno y funcional, diseñado para ofrecer amplitud, comodidad y organización en tu dormitorio.\n\n* 3 puertas de apertura práctica.\n* 2 cajones inferiores para guardar ropa y accesorios.\n* Amplio espacio interior de almacenamiento.\n* Baldas para organizar prendas y complementos.\n* Barra para colgar ropa.\n* Diseño moderno y elegante.\n* Excelente aprovechamiento del espacio.\n\nMedidas: 150 × 200 × 50 cm.\n\nCalidad, capacidad y diseño para mantener tu hogar siempre organizado.",
+      "category": "Armarios"
+    },
+    {
+      "price": 280,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.50.38-2-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.21.54.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.50.39.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.50.38-1-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.50.39-1-.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.50.38.jpeg"
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "8",
+      "categoryLabel": "Armarios",
+      "title": "Armario Eco 4 Puertas ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-17.15.43-1-.jpeg"
+      ],
+      "id": "Armario4puertas ",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Blanco"
+            },
+            {
+              "extra": 0,
+              "name": "Artico"
+            },
+            {
+              "extra": 0,
+              "name": "Cambrian"
+            },
+            {
+              "extra": 0,
+              "name": "Cerezo"
+            },
+            {
+              "extra": 0,
+              "name": "Wengue"
+            }
+          ],
+          "label": "Color "
+        }
+      ],
+      "description": "Armario moderno y funcional, diseñado para ofrecer gran capacidad de almacenamiento, comodidad y organización en tu dormitorio.\n\n* 4 puertas de apertura práctica.\n* 2 cajones inferiores para guardar ropa y accesorios.\n* Amplio espacio interior de almacenamiento.\n* Baldas para organizar prendas y complementos.\n* Barra para colgar ropa.\n* Diseño moderno y elegante.\n* Excelente aprovechamiento del espacio.\n\nMedidas: 200 × 200 × 50 cm.\n\nCalidad, amplitud y diseño para mantener tu hogar siempre organizado.",
+      "category": "Armarios"
     }
   ]
 }
