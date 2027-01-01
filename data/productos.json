@@ -7,7 +7,7 @@
       "visible": true,
       "ref": "1",
       "categoryLabel": "Sofás",
-      "title": "Sofá Oscar",
+      "title": "Sofá Oscar Chaiselongue ",
       "images": [
         "/data/uploads/sofa-oscar.jpeg"
       ],
@@ -48,11 +48,11 @@
       "category": "sofas"
     },
     {
-      "coverImage": "/data/uploads/sofa-cama.jpeg",
+      "coverImage": "",
       "price": 400,
       "galleryImages": [
-        "/data/uploads/whatsapp-image-2026-12-31-at-17.16.09.jpeg",
-        "/data/uploads/whatsapp-image-2026-12-31-at-17.16.08.jpeg"
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.35.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.50.jpeg"
       ],
       "variants": [],
       "requiresConfig": true,
@@ -96,7 +96,7 @@
           "label": "Lado chaislongue"
         }
       ],
-      "description": "sofa que se ase camita",
+      "description": "SOFÁ CAMA CHAISE LONGUE\n¡2 en 1: sofá y cama! Ideal para aprovechar el espacio, disfrutar de la comodidad diaria y disponer de una cama extra cuando la necesites. Diseño moderno y práctico, perfecto para cualquier salón.\nMedidas:\n* Ancho: 223 cm\n* Alto: 85 cm\n* Asiento: 45 cm de altura\n* Profundidad: 85 cm\n* Chaise longue: 146 cm",
       "category": "sofas"
     },
     {
