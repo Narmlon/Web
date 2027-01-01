@@ -836,7 +836,7 @@
       "requiresConfig": true,
       "visible": true,
       "ref": "16",
-      "categoryLabel": "Complementos",
+      "categoryLabel": "Cabeceros",
       "title": "Cabecero de polipiel ",
       "images": [
         "/data/uploads/whatsapp-image-2027-01-01-at-20.20.36.jpeg"
@@ -878,7 +878,7 @@
         }
       ],
       "description": "CABECERO DE POLIPIEL – DISEÑO Y ELEGANCIA PARA TU DORMITORIO\n\nCabecero tapizado en polipiel, diseñado para aportar un toque moderno y elegante a tu dormitorio. Combina estilo, comodidad y funcionalidad, convirtiéndose en el complemento perfecto para tu cama.\n\n* Tapizado en polipiel de fácil limpieza.\n* Diseño moderno y elegante.\n* Acabado suave y agradable al tacto.\n* Aporta comodidad como respaldo para la cama.\n* Fácil mantenimiento y limpieza.\n* Ideal para combinar con canapés y bases tapizadas.\n\nDisponible en diferentes medidas y acabados.\n\nRenueva tu dormitorio con un toque de estilo, confort y elegancia.",
-      "category": "Complementos"
+      "category": "Cabeceros"
     },
     {
       "price": 95,
@@ -941,7 +941,7 @@
       "visible": true,
       "ref": "18",
       "categoryLabel": "Colchones",
-      "title": "Colchón modelo white economico",
+      "title": "Colchón modelo White económico (22cm) - Viscoelástico ",
       "images": [
         "/data/uploads/whatsapp-image-2027-01-01-at-21.35.58-2-.jpeg"
       ],
@@ -1030,7 +1030,7 @@
       "visible": true,
       "ref": "19",
       "categoryLabel": "Colchones ",
-      "title": "Colchón Viscoelástico Grafeno 25cm",
+      "title": "Colchón Grafeno (25cm) - Viscoelástico ",
       "images": [
         "/data/uploads/whatsapp-image-2027-01-01-at-21.35.59-1-.jpeg"
       ],
@@ -1176,7 +1176,7 @@
       "visible": true,
       "ref": "21",
       "categoryLabel": "Colchones ",
-      "title": "Colchón Titanic (30 cm) – Muelles Ensacados",
+      "title": "Colchón Titanic (30 cm) – Muelles Ensacados y Viscoelástica",
       "images": [
         "/data/uploads/whatsapp-image-2027-01-01-at-21.35.58-1-.jpeg"
       ],
@@ -1241,7 +1241,7 @@
       "visible": true,
       "ref": "22",
       "categoryLabel": "Colchones ",
-      "title": "Colchón Royal (30 cm) – Muelles ensacados ",
+      "title": "Colchón Royal (30 cm) – Muelles ensacados y Viscoelástica",
       "images": [
         "/data/uploads/whatsapp-image-2027-01-01-at-21.35.59.jpeg"
       ],
@@ -1302,6 +1302,21 @@
       "configOptions": [],
       "description": "Colchón Yanis (35 cm) – Alta Gama\nEl Colchón Yanis es un modelo de alta gama de 35 cm de altura (con tecnología Visco Adaptive), pensado para ofrecer una acogida anatómica, firmeza equilibrada y un descanso fresco y reparador. Su acabado en tonos claros con detalle marrón y etiqueta frontal combina estética clásica con materiales orientados a la durabilidad.\nCaracterísticas principales\n* Muelles ensacados de alta densidad: soporte punto a punto que reduce la transferencia de movimientos y favorece la alineación de la columna\n*7cm de viscoelastico\n* Tejido superior Stretch Grafeno: suavidad y frescura que ayudan a regular la temperatura y eliminar la electricidad estática\n* Tejido exterior Stretch de alta calidad: elasticidad y confort superior para adaptarse al cuerpo\n* Excelente gramaje: mayor durabilidad, firmeza y soporte para un uso prolongado\n* Tejido inferior 3D: favorece la ventilación continua para mantener el colchón fresco e higiénico\n* Hilo de plata e hilo de carbono: tecnología orientada a neutralizar olores y mejorar la calidad del descanso\n* Higiénico y antialérgico: ayuda a reducir ácaros y bacterias para proteger el entorno de descanso\n* Platabanda con tejido nobuck y 4 asas: acabado elegante, resistente y fácil de manipular\n* Estructura fija (no desenfundable): optimizada para mayor estabilidad y resistencia (en la barra inferior de iconos también figura como reversible, indeformable, anatómico, viscogel y transpirable)",
       "category": "Colchones "
+    },
+    {
+      "price": 220,
+      "requiresConfig": false,
+      "visible": true,
+      "ref": "24",
+      "categoryLabel": "Complementos ",
+      "title": "Conjunto de Mesa y 6 Sillas (Comedor)",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-22.17.49-1-.jpeg"
+      ],
+      "id": "Mesaysillas",
+      "configOptions": [],
+      "description": "Conjunto de Mesa con 6 Sillas Negro\nEste conjunto de mesa con 6 sillas combina diseño, calidad y funcionalidad para encajar fácilmente en cualquier ambiente decorativo. Presentado en un elegante color negro uniforme y sofisticado, es una opción ideal para aportar un toque de elegancia a salas de estar y comedores.\nCaracterísticas principales\n* Conjunto completo: incluye 1 mesa y 6 sillas a juego en color negro\n* Diseño versátil: adaptable a cualquier estilo o ambiente decorativo\n* Acabado sofisticado: color uniforme que aporta elegancia y armonía al espacio\n* Ideal para comedor y salón: pensado para el uso diario en salas de estar y comedores\n* Calidad europea: diseñado y fabricado en Europa, destacando en diseño, calidad y funcionalidad\nMedidas aproximadas\n* Mesa: 140 cm de largo × 80 cm de ancho × 75 cm de alto\n* Sillas: 42 cm de ancho × 50 cm de fondo × 95 cm de alto",
+      "category": "Complementos"
     }
   ]
 }
