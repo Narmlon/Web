@@ -2,6 +2,11 @@
   "items": [
     {
       "price": 380,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.25.15.jpeg55.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.25.15.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.26.48.jpeg46.jpeg"
+      ],
       "variants": [],
       "requiresConfig": true,
       "visible": true,
@@ -44,7 +49,7 @@
           "label": "Lado Chaiselongue"
         }
       ],
-      "description": "Sofá Oscar con chaiselongue\n* Medidas totales: 265 cm x 155 cm\n* Fondo parte corta: 90 cm\n* Diseño moderno y elegante\n* Chaiselongue amplio y cómodo\n* Asientos confortables y espaciosos\n* Asientos deslizantes para mayor profundidad y confort\n* Respaldos reclinables multiposición para descanso personalizado\n* Cojines y respaldos acolchados de alta densidad\n* Estructura resistente y duradera\n* Tapizado suave y de fácil mantenimiento\n* Ideal para salón o zona de descanso\n* Perfecto para disfrutar en familia o recibir invitados",
+      "description": "Sofá Oscar con chaiselongue\n* Medidas totales: 265 cm x 155 cm\n* Fondo parte corta: 90 cm\n* Diseño moderno y elegante\n* Chaiselongue amplio y cómodo\n* Asientos confortables y espaciosos\n* Asientos deslizantes para mayor profundidad y confort\n* Respaldos reclinables multiposición para descanso personalizado\n* Cojines y respaldos acolchados de alta densidad\n* Estructura resistente y duradera\n* Tapizado suave y de fácil mantenimiento\n\nIdeal para salón o zona de descanso, perfecto para disfrutar en familia o recibir invitados",
       "category": "sofas"
     },
     {
