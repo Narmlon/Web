@@ -109,42 +109,55 @@
       "category": "sofas"
     },
     {
-      "price": 250,
+      "price": 750,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.43.55.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.47.29.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.47.31.jpeg"
+      ],
       "requiresConfig": true,
       "visible": true,
       "ref": "3 ",
-      "categoryLabel": "Armarios ",
-      "title": "Armario 3p",
-      "id": "Armario ",
+      "categoryLabel": "Sofás",
+      "title": "Sofa Flora Rinconera ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.42.01.jpeg"
+      ],
+      "id": "Sofaflora ",
       "configOptions": [
         {
           "choices": [
             {
               "extra": 0,
-              "name": "Blanco "
+              "name": "Plomo"
             },
             {
               "extra": 0,
-              "name": "Artico"
+              "name": "Cemento "
             },
             {
               "extra": 0,
-              "name": "Cambrian "
-            },
-            {
-              "extra": 0,
-              "name": "Wengue "
-            },
-            {
-              "extra": 0,
-              "name": "Cerezo"
+              "name": "Crema"
             }
           ],
           "label": "Color "
+        },
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Derecha"
+            },
+            {
+              "extra": 0,
+              "name": "Izquierda "
+            }
+          ],
+          "label": "Elige lado chaiselongue "
         }
       ],
-      "description": "armario de 3 puertas almacenaje ",
-      "category": "Armarios "
+      "description": "Sofá modelo Flora Rinconera\n* Sistema reclinable en seis posiciones para máximo confort\n* Convertible en sofá-cama, ideal para uso diario o invitados\nMedidas:\n* Ancho total: 344 cm\n* Parte larga: 200 cm\n* Parte corta: 150 cm\n* Altura: 100 cm\n Diseño moderno y funcional, cabezales ergonómicos con ajuste multiposición, asientos amplios y confortables, estructura resistente y duradera.\nPerfecto para salón principal o zonas de descanso\nCombina comodidad, estilo y versatilidad",
+      "category": "sofas "
     }
   ]
 }
