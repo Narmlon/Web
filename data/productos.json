@@ -49,7 +49,7 @@
           "label": "Lado Chaiselongue"
         }
       ],
-      "description": "Sofá Oscar con chaiselongue\n* Medidas totales: 265 cm x 155 cm\n* Fondo parte corta: 90 cm\n* Diseño moderno y elegante\n* Chaiselongue amplio y cómodo\n* Asientos confortables y espaciosos\n* Asientos deslizantes para mayor profundidad y confort\n* Respaldos reclinables multiposición para descanso personalizado\n* Cojines y respaldos acolchados de alta densidad\n* Estructura resistente y duradera\n* Tapizado suave y de fácil mantenimiento\n\nIdeal para salón o zona de descanso, perfecto para disfrutar en familia o recibir invitados",
+      "description": "Sofá Oscar con chaiselongue\n* Medidas totales: 265 cm x 145 cm\n* Fondo parte corta: 90 cm\n* Diseño moderno y elegante\n* Chaiselongue amplio y cómodo\n* Asientos confortables y espaciosos\n* Asientos deslizantes para mayor profundidad y confort\n* Respaldos reclinables multiposición para descanso personalizado\n* Cojines y respaldos acolchados de alta densidad\n* Estructura resistente y duradera\n* Tapizado suave y de fácil mantenimiento\n\nIdeal para salón o zona de descanso, perfecto para disfrutar en familia o recibir invitados",
       "category": "sofas"
     },
     {
@@ -158,6 +158,102 @@
       ],
       "description": "Sofá modelo Flora Rinconera\n* Sistema reclinable en seis posiciones para máximo confort\n* Convertible en sofá-cama, ideal para uso diario o invitados\nMedidas:\n* Ancho total: 344 cm\n* Parte larga: 200 cm\n* Parte corta: 150 cm\n* Altura: 100 cm\n Diseño moderno y funcional, cabezales ergonómicos con ajuste multiposición, asientos amplios y confortables, estructura resistente y duradera.\nPerfecto para salón principal o zonas de descanso\nCombina comodidad, estilo y versatilidad",
       "category": "sofas "
+    },
+    {
+      "price": 410,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.02.33.jpeg46.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.02.33.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.02.32.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.02.44.jpeg5.jpeg"
+      ],
+      "variants": [],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "4",
+      "categoryLabel": "Sofás",
+      "title": "Sofa Imperial Puff Movible ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-15.05.59.jpeg"
+      ],
+      "id": "Sofaimperial ",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": 0,
+              "name": "Cemento"
+            },
+            {
+              "extra": 0,
+              "name": "Plomo"
+            },
+            {
+              "extra": 0,
+              "name": "Negro"
+            },
+            {
+              "extra": 0,
+              "name": "Beige "
+            }
+          ],
+          "label": "Color "
+        }
+      ],
+      "description": "Sofá Imperial Con Puff Movible \n* Medidas: 263 cm ancho x 90 cm fondo-163cm total fondo con el puff\n* Diseño moderno y elegante\n* Asientos amplios, cómodos y deslizantes \n* Respaldos reclinables, acolchados de gran confort\n* Estructura resistente y duradera\nIdeal para salones amplios, puff movible para mayor comodidad, fácil de combinar con cualquier decoración.",
+      "category": "sofas"
+    },
+    {
+      "price": 400,
+      "galleryImages": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.16.57.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.16.59.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.15.13.jpeg"
+      ],
+      "variants": [
+        {
+          "name": "Sofa 2 Plazas",
+          "price": 240
+        },
+        {
+          "name": "Sofa 3 Plazas",
+          "price": 260
+        },
+        {
+          "name": "Pack 3+2 ",
+          "price": 400
+        }
+      ],
+      "requiresConfig": true,
+      "visible": true,
+      "ref": "5",
+      "categoryLabel": "Sofás ",
+      "title": "Sofa Grecia 3+2 ",
+      "images": [
+        "/data/uploads/whatsapp-image-2027-01-01-at-16.16.15.jpeg"
+      ],
+      "id": "Sofagrecia ",
+      "configOptions": [
+        {
+          "choices": [
+            {
+              "extra": "",
+              "name": "Gris oscuro"
+            },
+            {
+              "extra": 0,
+              "name": "Gris claro"
+            },
+            {
+              "extra": 0,
+              "name": "Beige"
+            }
+          ],
+          "label": "Color "
+        }
+      ],
+      "description": "Sofá Grecia 3+2\n* Diseño moderno y elegante\n* Asientos amplios y cómodos\n* Respaldos acolchados de gran confort\n* Brazos acolchados\n* Estructura resistente y duradera\n* Ideal para salón o sala de estar\n* Disponible en colores: Gris oscuro, gris claro y beige\n\nMedidas sofá 3 plazas:\n* Ancho: 180 cm\n* Fondo aproximado: 90 cm\n* Asientos de 72 cm cada uno\n\nMedidas sofá 2 plazas:\n* Ancho: 140 cm\n* Fondo aproximado: 90 cm\n* Asientos de 52 cm cada uno",
+      "category": "sofas"
     }
   ]
 }
