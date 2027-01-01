@@ -51,8 +51,12 @@
       "coverImage": "",
       "price": 400,
       "galleryImages": [
-        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.35.jpeg",
-        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.50.jpeg"
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.50.jpegjh.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.50.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.51.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.51.jpegkhik.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.51.jpeghvbj.jpeg",
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.51.jpegkkj.jpeg"
       ],
       "variants": [],
       "requiresConfig": true,
@@ -61,7 +65,7 @@
       "categoryLabel": "Sofás",
       "title": "Sofa Cama Chaiselongue",
       "images": [
-        "/data/uploads/whatsapp-image-2026-12-31-at-17.16.08.jpeg"
+        "/data/uploads/whatsapp-image-2027-01-01-at-14.18.35.jpeg"
       ],
       "id": "SofaCama",
       "configOptions": [
